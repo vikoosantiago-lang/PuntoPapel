@@ -318,3 +318,33 @@ la base de datos local ya configurada.
 
 - Repositorio: https://github.com/vikoosantiago-lang/PuntoPapel
 - Manual Técnico en PDF, entregado por separado.
+
+## Habilitar el administrador en una instalación nueva
+
+Después de importar los scripts SQL, generar un hash desde la terminal:
+
+```bat
+php utilities/01_generate_password.php
+```
+
+Copiar el hash completo y, desde un cliente MySQL conectado como
+administrador, ejecutar lo siguiente sustituyendo el marcador:
+
+```sql
+USE puntopapel;
+
+UPDATE usuarios
+SET password_hash = 'PEGAR_AQUI_EL_HASH_GENERADO'
+WHERE username = 'empleado_eq_1';
+```
+
+Iniciar sesión en la aplicación con:
+
+- Usuario: empleado_eq_1
+- Contraseña: la utilizada para generar el hash.
+
+Los usuarios iniciales con !SIN_LOGIN_WEB no pueden iniciar sesión
+hasta que se les asigne un hash válido.
+
+Este procedimiento es para una instalación nueva. No es necesario
+repetirlo sobre una cuenta que ya funciona.

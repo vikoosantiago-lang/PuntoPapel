@@ -71,3 +71,52 @@ no procesa cobros con bancos.
 
 El portal público permite consultar productos.
 Todavía no incluye carrito, pagos online ni pedidos de clientes.
+
+## Respaldo y restauración
+
+Se requiere Bash, MySQL y mysqldump disponibles en PATH.
+
+Crear el archivo privado `config/mysql-backup.cnf`:
+
+```ini
+[client]
+host=localhost
+port=3306
+user=CUENTA_AUTORIZADA
+password="CONFIGURAR_LOCALMENTE"
+default-character-set=utf8mb4
+```
+
+La cuenta necesita permisos para exportar datos, vistas,
+procedimientos, triggers y eventos. Para restaurar también
+necesita permisos de creación e importación.
+
+No publicar este archivo ni los respaldos en GitHub.
+
+### Crear un respaldo
+
+Desde la raíz del proyecto:
+
+```bash
+bash sql/06_backup.sh
+```
+
+El script guarda el respaldo en `backups/`.
+
+### Restaurar en una base de prueba
+
+```bash
+bash sql/07_restore.sh
+```
+
+Selecciona el respaldo más reciente y crea
+`puntopapel_prueba_restore`. Si esa base ya existe,
+se detiene sin sobrescribirla.
+
+La prueba realizada mostró 205 ventas tanto en la base
+original como en la restaurada. Antes de utilizar las
+rutinas restauradas deben revisarse sus definidores,
+permisos y referencias a esquemas.
+
+Los scripts se ejecutan manualmente. La programación
+automática del respaldo todavía no está configurada.

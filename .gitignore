@@ -11,3 +11,5 @@
 
 # Registros
 *.log
+
+/procedimientos_exportados.tmp

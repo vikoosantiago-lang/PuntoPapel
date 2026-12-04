@@ -1,0 +1,13 @@
+# Credenciales locales
+/config/secrets.local.php
+/config/mysql-backup.cnf
+.env
+.env.*
+
+# Respaldos: conservar únicamente la protección de la carpeta
+/backups/*
+!/backups/.htaccess
+!/backups/.gitkeep
+
+# Registros
+*.log

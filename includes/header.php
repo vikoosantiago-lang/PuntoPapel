@@ -32,7 +32,7 @@ if (in_array($usuario['rol'], ['admin', 'cajero'], true)) {
 
     <title><?= e($titulo) ?> | PuntoPapel</title>
 
-    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/assets/css/styles.css">
 </head>
 
 <body class="min-h-screen bg-[#F7FAFC] text-[#1A202C]">

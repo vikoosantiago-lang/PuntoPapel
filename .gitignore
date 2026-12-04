@@ -13,3 +13,5 @@
 *.log
 
 /procedimientos_exportados.tmp
+
+/node_modules/

@@ -1,0 +1,23 @@
+{
+  "name": "puntopapel_parte5",
+  "version": "1.0.0",
+  "description": "Aplicación de papelería desarrollada con PHP, MySQL, PDO\r y Tailwind CSS.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/vikoosantiago-lang/PuntoPapel.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/vikoosantiago-lang/PuntoPapel/issues"
+  },
+  "homepage": "https://github.com/vikoosantiago-lang/PuntoPapel#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}

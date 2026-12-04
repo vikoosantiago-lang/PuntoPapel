@@ -89,8 +89,6 @@ GRANT SELECT ON puntopapel.envios TO 'pp3_rol_cajero'@'%';
 GRANT INSERT ON puntopapel.ventas TO 'pp3_rol_cajero'@'%';
 GRANT INSERT ON puntopapel.detalle_ventas TO 'pp3_rol_cajero'@'%';
 GRANT INSERT ON puntopapel.pagos TO 'pp3_rol_cajero'@'%';
-GRANT EXECUTE ON PROCEDURE puntopapel.sp_registrar_venta TO 'pp3_rol_cajero'@'%';
-GRANT EXECUTE ON PROCEDURE puntopapel.sp_recibir_compra TO 'pp3_rol_almacenista'@'%';
 GRANT SELECT ON puntopapel.v_pp3_catalogo TO 'pp3_rol_portal'@'%';
 GRANT 'pp3_rol_admin'@'%' TO 'pp3_admin'@'localhost';
 SET DEFAULT ROLE 'pp3_rol_admin'@'%' TO 'pp3_admin'@'localhost';

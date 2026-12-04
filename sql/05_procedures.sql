@@ -435,3 +435,6 @@ TO 'pp3_rol_cajero'@'%';
 GRANT EXECUTE
 ON PROCEDURE puntopapel.sp_reporte_ventas_periodo
 TO 'pp3_rol_cajero'@'%';
+
+GRANT EXECUTE ON PROCEDURE puntopapel.sp_registrar_venta TO 'pp3_rol_cajero'@'%';
+GRANT EXECUTE ON PROCEDURE puntopapel.sp_recibir_compra TO 'pp3_rol_almacenista'@'%';
